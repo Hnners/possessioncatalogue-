@@ -10,7 +10,7 @@
   --accent-ink: #1b1916;
   --tape: #e9dcae;
   --danger: #ff6a5c;
-  --head: 'Big Shoulders Stencil Display', 'Arial Narrow', sans-serif;
+  --head: 'Barlow Condensed', 'Arial Narrow', sans-serif;
   --body: 'Work Sans', system-ui, sans-serif;
   --mono: 'IBM Plex Mono', ui-monospace, monospace;
   --r: 8px;
@@ -26,7 +26,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
 .brand-mark { width: 50px; height: 50px; background: var(--accent); color: var(--accent-ink); display: flex; align-items: center; justify-content: center; border-radius: var(--r); }
 .brand-text { display: flex; flex-direction: column; }
-.brand-name { font-family: var(--head); font-size: 42px; font-weight: 800; letter-spacing: .05em; line-height: .95; }
+.brand-name { font-family: var(--head); font-size: 42px; font-weight: 700; letter-spacing: .05em; line-height: .95; }
 .brand-sub { font-family: var(--mono); font-size: 10.5px; color: var(--muted); letter-spacing: .08em; }
 .tabs { display: flex; gap: 2px; }
 .tabs a { padding: 10px 16px; color: #c3bbb0; text-decoration: none; font-weight: 600; font-size: 15px; letter-spacing: .04em; text-transform: uppercase; border-bottom: 3px solid transparent; }
@@ -50,7 +50,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .fab:hover { background: var(--accent-2); }
 
 /* common */
-h2.section { margin: 0; font-family: var(--head); font-size: 28px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+h2.section { margin: 0; font-family: var(--head); font-size: 28px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
 h3.sub { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .section-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
 .muted { color: var(--muted); }
@@ -74,7 +74,7 @@ h3.sub { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .1em; tex
 .card:active { transform: scale(.99); }
 .card-img { aspect-ratio: 16/9; background: var(--panel-2) center/cover no-repeat; display: flex; align-items: center; justify-content: center; color: #6c645a; }
 .card-body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 4px; }
-.room-name { font-family: var(--head); font-size: 30px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; line-height: 1; }
+.room-name { font-family: var(--head); font-size: 30px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1; }
 .ha-badge { font-family: var(--mono); font-size: 10.5px; color: #8fc6e8; border: 1px solid #3c5a6c; border-radius: 4px; padding: 1px 5px; }
 
 /* spots */
@@ -90,7 +90,7 @@ h3.sub { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .1em; tex
 .box::before { content: ''; position: absolute; left: 50%; top: 0; width: 34px; margin-left: -17px; height: 10px; background: var(--tape); opacity: .55; z-index: 1; }
 .box-img { aspect-ratio: 4/3; background: #3a332b center/cover no-repeat; display: flex; align-items: center; justify-content: center; color: #8a7558; }
 .box-body { padding: 8px 10px 10px; display: flex; flex-direction: column; gap: 3px; }
-.box-label { font-family: var(--head); font-size: 24px; font-weight: 800; letter-spacing: .05em; color: var(--accent); text-transform: uppercase; line-height: 1; }
+.box-label { font-family: var(--head); font-size: 24px; font-weight: 700; letter-spacing: .05em; color: var(--accent); text-transform: uppercase; line-height: 1; }
 .box-name { font-weight: 600; font-size: 14.5px; line-height: 1.25; }
 .box-match { position: absolute; top: 8px; right: 8px; z-index: 2; background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 10px; }
 

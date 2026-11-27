@@ -19,7 +19,7 @@ from . import db, ha
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("crap")
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 HERE = os.path.dirname(__file__)
 OPTIONS_PATH = os.path.join(db.DATA_DIR, "options.json")
 DEFAULTS = {"max_upload_mb": 25, "photo_max_px": 2048, "publish_sensor": True}
